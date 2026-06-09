@@ -1,0 +1,200 @@
+:root {
+    --cg-brown: #220C10;
+    --cg-granite: #506C64;
+    --cg-pearl-acqua: #77CBB9;
+    --cg-pacific-blue: #75B8C8;
+    --cg-silver: #CDD3D5;
+}
+
+/* -----------------------------------------------------------
+        BASE
+    ---------------------------------------------------------- */
+body{
+    background-color: var(--cg-silver);
+}
+
+.bg-custom-dark{
+    background: linear-gradient(135deg, var(--cg-granite) 0%, var(--cg-pacific-blue) 100%);
+    min-height: 100vh;
+}
+
+.img-logo-login{
+    height: 15vh;
+}
+
+/* -----------------------------------------------------------
+        NAVBAR
+    ---------------------------------------------------------- */
+.navbar-cg {
+    background: var(--cg-granite);
+}
+
+.navbar-link:hover {
+    color: var(--cg-brown);
+}
+
+/* -----------------------------------------------------------
+        IMMAGINE HOME (index.php)
+    ---------------------------------------------------------- */
+.hero-section{
+    background: linear-gradient(135deg, var(--cg-granite) 0%, var(--cg-pacific-blue) 100%);
+}
+
+/* -----------------------------------------------------------
+        BOSS CARD (register.php)
+    ---------------------------------------------------------- */
+.boss-card{
+    background: linear-gradient(135deg, #1a1a2e 60%, #3c1a1a 100%);
+    border: 2px solid #000;
+    border-radius: 12px;
+    color: #fff;
+}
+
+.boss-hp-bar{
+    height: 18px;
+    border-radius: 9px;
+    background: #3a3a5c;
+    overflow: hidden;
+}
+
+.boss-hp-fill{
+    height:100%;
+    border-radius: 9px;
+    background: linear-gradient(90deg, #e24b4a,#ef9f27);
+}
+
+
+/* -----------------------------------------------------------
+        BUTTONS
+    ---------------------------------------------------------- */
+
+.btn-custom-primary {
+    background: var(--cg-brown);
+    border-color: var(--cg-granite);
+    color: #fff;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.btn-custom-primary:hover, .btn-custom-primary:focus {
+    background: var(--cg-granite);
+    color: #fff;
+    transform: translateY(-1px);
+}
+
+.btn-custom-home-reverse {
+    background: var(--cg-pacific-blue);
+    border-color: var(--cg-pearl-acqua);
+    font-weight: 700;
+    border-radius: 10px;
+}
+.btn-custom-home-reverse:hover {
+    background: var(--cg-brown);
+    color: #fff;
+}
+
+/* -----------------------------------------------------------
+        AVATAR (profile.php)
+    ---------------------------------------------------------- */
+.avatar-container {
+    /* dimensioni mobile */
+    height: 25vh;
+    width: 25vh;
+}
+
+.icon-class{
+    height: 3vh;
+}
+
+/* -----------------------------------------------------------
+        XP BAR (profile.php)
+    ---------------------------------------------------------- */
+.xp-bar {
+    height: 10px;
+    border-radius: 5px;
+    background: #e9ecef;
+    overflow: hidden;
+}
+
+.xp-fill{
+    height: 100%;
+    border-radius: 5px;
+    background: linear-gradient(90deg, var(--cg-granite), var(--cg-pearl-acqua));
+}
+
+.feed-avatar{
+    width: 60px;
+    height: 60px;
+}
+
+.page-logo {
+    height: 30px
+}
+
+.avatar-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.avatar-summary{
+    border-radius: 50%;
+    width: 2.5rem;
+    height: 2.5rem;
+}
+
+ /* =========================== LEADERBOARD ========================  */
+
+.leaderboard-row:hover{
+    box-shadow: 2px 2px 4px rgba(127,119,221,.2);
+}
+
+/* ========================== ADMIN ================================ */
+.admin-stat-card{
+    border-radius: 10px;
+    background: #fff;
+}
+
+
+/* ===================== GESTIONE IMMAGINI ===================== */
+
+.medal-img {
+    height: 7vh;
+}
+
+.main-page-img {
+    height: 15vh;
+}
+
+.img-class-register{
+    height: 10vh;
+}
+
+.icon-class-header {
+    height: 3vh;
+}
+
+.img-actions {
+    height: 15vh;
+}
+
+.add-button-img{
+    height: 5vh;
+}
+
+.img-dashboard-admin{
+    height: 10vh;
+}
+
+.img-user-admin-dashboard{
+    height: 3vh;
+}
+
+/* Tablet e su */
+@media (min-width: 768px) {
+    .avatar-container {
+        width: 120px;
+        height: 120px;
+    }
+}
